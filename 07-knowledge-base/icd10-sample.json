@@ -1,0 +1,157 @@
+{
+ "dataset": "icd10-sample",
+ "note": "عيّنة أولية 30 ترميزًا للإستخدام في الواجهة؛ ليس مرجع ترميز رسمي.",
+ "count": 30,
+ "items": [
+  {
+   "code": "I10",
+   "ar": "فرط ضغط أساسي",
+   "en": "Essential hypertension"
+  },
+  {
+   "code": "E11.9",
+   "ar": "سكري نوع 2 بدون مضاعفات",
+   "en": "T2DM without complications"
+  },
+  {
+   "code": "J18.9",
+   "ar": "التهاب رئوي غير محدد",
+   "en": "Pneumonia, unspecified"
+  },
+  {
+   "code": "J45.9",
+   "ar": "ربو غير محدد",
+   "en": "Asthma, unspecified"
+  },
+  {
+   "code": "N18.3",
+   "ar": "مرض كلوي مزمن مرحلة 3",
+   "en": "CKD stage 3"
+  },
+  {
+   "code": "K29.7",
+   "ar": "التهاب معدة غير محدد",
+   "en": "Gastritis, unspecified"
+  },
+  {
+   "code": "F41.1",
+   "ar": "اضطراب قلق معمّم",
+   "en": "Generalized anxiety disorder"
+  },
+  {
+   "code": "F32.1",
+   "ar": "نوبة اكتئاب متوسطة",
+   "en": "Moderate depressive episode"
+  },
+  {
+   "code": "M54.5",
+   "ar": "ألم أسفل الظهر",
+   "en": "Low back pain"
+  },
+  {
+   "code": "R51",
+   "ar": "صداع",
+   "en": "Headache"
+  },
+  {
+   "code": "I48.9",
+   "ar": "رجفان أذيني",
+   "en": "Atrial fibrillation"
+  },
+  {
+   "code": "I50.9",
+   "ar": "قصور قلب",
+   "en": "Heart failure"
+  },
+  {
+   "code": "E78.5",
+   "ar": "فرط دهون الدم",
+   "en": "Hyperlipidemia"
+  },
+  {
+   "code": "A09",
+   "ar": "إسهال/نزلة معدية",
+   "en": "Infectious diarrhea"
+  },
+  {
+   "code": "B19.9",
+   "ar": "التهاب كبد فيروسي",
+   "en": "Viral hepatitis, unspecified"
+  },
+  {
+   "code": "D50.9",
+   "ar": "فقر دم بعوز الحديد",
+   "en": "Iron deficiency anemia"
+  },
+  {
+   "code": "U07.1",
+   "ar": "COVID-19",
+   "en": "COVID-19"
+  },
+  {
+   "code": "A15.0",
+   "ar": "سل رئوي",
+   "en": "Pulmonary tuberculosis"
+  },
+  {
+   "code": "B54",
+   "ar": "ملاريا",
+   "en": "Malaria"
+  },
+  {
+   "code": "A01.0",
+   "ar": "تيفوئيد",
+   "en": "Typhoid fever"
+  },
+  {
+   "code": "O26.9",
+   "ar": "مضاعفات حمل",
+   "en": "Pregnancy-related condition"
+  },
+  {
+   "code": "R06.0",
+   "ar": "ضيق نفس",
+   "en": "Dyspnea"
+  },
+  {
+   "code": "R07.9",
+   "ar": "ألم صدر",
+   "en": "Chest pain, unspecified"
+  },
+  {
+   "code": "R10.4",
+   "ar": "ألم بطن",
+   "en": "Abdominal pain"
+  },
+  {
+   "code": "R50.9",
+   "ar": "حمّى",
+   "en": "Fever"
+  },
+  {
+   "code": "L03.9",
+   "ar": "التهاب نسيج خلوي",
+   "en": "Cellulitis"
+  },
+  {
+   "code": "H66.9",
+   "ar": "التهاب أذن وسطى",
+   "en": "Otitis media"
+  },
+  {
+   "code": "J06.9",
+   "ar": "التهاب بلعوم علوي حاد",
+   "en": "Acute upper respiratory infection"
+  },
+  {
+   "code": "N39.0",
+   "ar": "التهاب مجاري بولية",
+   "en": "Urinary tract infection"
+  },
+  {
+   "code": "I63.9",
+   "ar": "سكتة دماغية إقفارية",
+   "en": "Cerebral infarction"
+  }
+ ]
+}

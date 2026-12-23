@@ -1,0 +1,91 @@
+{
+ "dataset": "drug-interactions",
+ "disclaimer_ar": "قائمة أولية صغيرة (14 زوجًا) — للتوسيع من قاعدة رسمية مثل Lexicomp/BNF.",
+ "count": 14,
+ "items": [
+  {
+   "a": "warfarin",
+   "b": "aspirin",
+   "severity": "high",
+   "note": "خطر نزف كبير — تجنّب إلا بمبرّر واضح"
+  },
+  {
+   "a": "warfarin",
+   "b": "metronidazole",
+   "severity": "high",
+   "note": "يرفع INR بشكل حادّ"
+  },
+  {
+   "a": "warfarin",
+   "b": "ciprofloxacin",
+   "severity": "high",
+   "note": "يرفع INR"
+  },
+  {
+   "a": "metformin",
+   "b": "furosemide",
+   "severity": "moderate",
+   "note": "خطر حماض إذا جفاف/قصور كلوي"
+  },
+  {
+   "a": "simvastatin",
+   "b": "azithromycin",
+   "severity": "high",
+   "note": "خطر انحلال عضلي"
+  },
+  {
+   "a": "ceftriaxone",
+   "b": "calcium_iv",
+   "severity": "high",
+   "note": "ممنوع في الرضّع <28 يومًا"
+  },
+  {
+   "a": "losartan",
+   "b": "spironolactone",
+   "severity": "high",
+   "note": "فرط بوتاسيوم"
+  },
+  {
+   "a": "ibuprofen",
+   "b": "losartan",
+   "severity": "moderate",
+   "note": "يقلّل فعاليّة ARB ويزيد الكرياتينين"
+  },
+  {
+   "a": "prednisolone",
+   "b": "ibuprofen",
+   "severity": "moderate",
+   "note": "خطر قرحة GI"
+  },
+  {
+   "a": "ondansetron",
+   "b": "azithromycin",
+   "severity": "moderate",
+   "note": "إطالة QTc"
+  },
+  {
+   "a": "enoxaparin",
+   "b": "aspirin",
+   "severity": "high",
+   "note": "خطر نزف"
+  },
+  {
+   "a": "clarithromycin",
+   "b": "simvastatin",
+   "severity": "high",
+   "note": "ممنوع — انحلال عضلي"
+  },
+  {
+   "a": "metformin",
+   "b": "contrast_iv",
+   "severity": "high",
+   "note": "وقف الميتفورمين قبل/بعد التباين"
+  },
+  {
+   "a": "ssri",
+   "b": "tramadol",
+   "severity": "high",
+   "note": "خطر متلازمة السيروتونين"
+  }
+ ]
+}

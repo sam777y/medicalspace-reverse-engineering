@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/medicalspace-ai-analysis.schema.json",
+  "title": "Visit AI Analysis — output contract",
+  "description": "حقول هذه المخطّط مأخوذة من بطاقات الواجهة المرصودة في لقطات medicalspace.app: Clinical Summary / Important for you / Red Flags / Differential Diagnosis / Suggested Investigations.",
+  "type": "object",
+  "required": ["clinical_summary", "important_for_you", "red_flags", "differential_diagnoses", "suggested_investigations", "treatment_review", "missing_information", "voice_summary", "meta"],
+  "additionalProperties": false,
+  "properties": {
+    "clinical_summary": { "type": "string", "minLength": 40, "maxLength": 1400, "description": "البطاقة الأولى في اللقطة" },
+    "important_for_you": { "type": "string", "minLength": 20, "maxLength": 600, "description": "بطاقة 'Important for you' + نص الملخّص الصوتي القابل للتشغيل" },
+    "red_flags": {
+      "type": "object",
+      "required": ["present", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "present": { "type": "boolean" },
+        "items": { "type": "array", "items": { "type": "string" } }
+      },
+      "if": { "properties": { "present": { "const": true } } },
+      "then": { "properties": { "items": { "minItems": 1 } } }
+    },
+    "differential_diagnoses": {
+      "type": "array", "minItems": 1, "maxItems": 8,
+      "items": {
+        "type": "object", "required": ["diagnosis", "priority", "rationale"], "additionalProperties": false,
+        "properties": {
+          "diagnosis": { "type": "string", "minLength": 3, "maxLength": 160 },
+          "priority": { "type": "string", "enum": ["high", "moderate", "low"] },
+          "rationale": { "type": "string", "maxLength": 600 }
+        }
+      }
+    },
+    "suggested_investigations": {
+      "type": "array", "maxItems": 10,
+      "items": {
+        "type": "object", "required": ["item", "priority", "rationale"], "additionalProperties": false,
+        "properties": {
+          "item": { "type": "string", "minLength": 3, "maxLength": 200 },
+          "priority": { "type": "string", "enum": ["high", "moderate", "low"] },
+          "rationale": { "type": "string", "maxLength": 600 }
+        }
+      }
+    },
+    "treatment_review": {
+      "type": "object", "required": ["notes", "prescription_issues"], "additionalProperties": false,
+      "properties": {
+        "notes": { "type": "array", "items": { "type": "string" } },
+        "prescription_issues": {
+          "type": "array", "maxItems": 10,
+          "items": {
+            "type": "object", "required": ["drug", "issue", "severity"], "additionalProperties": false,
+            "properties": {
+              "drug": { "type": "string" },
+              "issue": { "type": "string" },
+              "severity": { "type": "string", "enum": ["high", "moderate", "low"] }
+            }
+          }
+        }
+      }
+    },
+    "missing_information": { "type": "array", "items": { "type": "string", "maxLength": 200 }, "maxItems": 12 },
+    "voice_summary": { "type": "string", "minLength": 20, "maxLength": 400, "description": "≤45 كلمة تُقرأ صوتيًّا" },
+    "meta": {
+      "type": "object", "required": ["language", "confidence", "disclaimer"], "additionalProperties": false,
+      "properties": {
+        "language": { "type": "string", "enum": ["ar", "en", "fr", "tr"] },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "disclaimer": { "type": "string", "minLength": 20 },
+        "model": { "type": "string" },
+        "generated_at": { "type": "string", "format": "date-time" }
+      }
+    }
+  }
+}

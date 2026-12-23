@@ -1,0 +1,58 @@
+{
+  "_provenance": {
+    "source": "https://medicalspace.app/assets/ai-summary.webp | ai-differential.webp | ai-investigations.webp",
+    "extracted_on": "2026-12-23",
+    "method": "نسخ حرفي بالعين من لقطات الشاشة الرسمية (OCR بصري)",
+    "status": "REAL TEXT FROM PUBLISHED SCREENSHOTS — ليس اختلاقًا؛ النصوص مبتورة عند 'See more' كما في اللقطة",
+    "ui_labels_observed": ["AI Medical Assistant", "Clinical Decision Support", "Regenerate AI", "Clinical Summary", "Important for you", "Red Flags", "Differential Diagnosis", "Suggested Investigations", "High Priority", "Moderate Priority", "Low Priority", "high", "low", "See more"]
+  },
+  "visit_context_implied_by_screenshot": {
+    "age": 54,
+    "sex": "male",
+    "reason": "hypertension follow-up",
+    "home_bp_2w": "145–152/88–94 mmHg",
+    "current_medication": "amlodipine 5 mg daily (adherence reported)",
+    "clinic_bp": ["148/92", "146/90"],
+    "plan_mentioned": "losartan (ARB) initiation documented in plan"
+  },
+  "observed_output": {
+    "clinical_summary": "54-year-old man attending hypertension follow-up. Home blood pressures over 2 weeks were reported as 145–152/88–94 mmHg despite reported adherence to amlodipine 5 mg daily. In-clinic BP was",
+    "important_for_you": "Blood pressure remains above target both at home and in clinic despite reported adherence to amlodipine 5 mg daily, without documented symptoms of acute",
+    "red_flags": { "present": false, "items": [], "rendered_text": "No clinically important red flags identified." },
+    "differential_diagnoses": [
+      {
+        "diagnosis": "Persistently uncontrolled essential hypertension",
+        "priority": "high",
+        "rationale": "This is the clinician-documented assessment and is supported by repeated clinic BP of 148/92 and 146/90 mmHg plus home readings of 145–152/88–94 mmHg over 2 weeks"
+      },
+      {
+        "diagnosis": "Secondary contributors or secondary hypertension",
+        "priority": "low",
+        "rationale": "Persistent hypertension can have"
+      }
+    ],
+    "suggested_investigations": [
+      {
+        "item": "Serum creatinine, eGFR, and potassium 1–2 weeks after starting losartan.",
+        "priority": "high",
+        "rationale": "This is already included in the documented plan and is clinically relevant to assess renal function and potassium response after ARB initiation."
+      },
+      {
+        "item": "Review a properly obtained home blood-pressure log, including measurement",
+        "priority": "moderate",
+        "rationale": "Home readings are persistently elevated, and confirmation of technique and longitudinal response will help assess treatment effect."
+      },
+      {
+        "item": "Consider cardiovascular risk assessment, including lipid testing, if not recently",
+        "priority": "low",
+        "rationale": ""
+      }
+    ]
+  },
+  "derived_insights": {
+    "output_card_order": ["clinical_summary", "important_for_you", "red_flags", "differential_diagnoses", "suggested_investigations"],
+    "priority_vocabulary": ["high", "moderate", "low"],
+    "reasoning_style_observed": "المبرّرات تشير صراحةً إلى 'already included in the documented plan' — أي أن الوكيل يُقارن اقتراحه بخطة الطبيب الموثّقة ولا يعيد اقتراح ما هو موجود، بل يشرح علاقته بالخطة.",
+    "voice_section_observed": "بطاقة 'Important for you' تحمل زرّ تشغيل صوتي (play) → الملخّص الصوتي يُقرأ من نفس الحقل."
+  }
+}

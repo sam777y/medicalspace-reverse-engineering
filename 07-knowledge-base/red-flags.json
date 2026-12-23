@@ -1,0 +1,66 @@
+{
+ "dataset": "red-flags",
+ "count": 10,
+ "items": [
+  {
+   "id": "rf-chest",
+   "condition": "ألم صدر + تغيّر ST/ارتفاع تروبونين",
+   "action": "تفعيل مسار STEMI فوري — لا تُؤجّل",
+   "urgency": "emergency"
+  },
+  {
+   "id": "rf-stroke",
+   "condition": "خلل عصبي بؤري حاد (BE-FAST)",
+   "action": "مسار سكتة — نافذة thrombolysis 4.5h",
+   "urgency": "emergency"
+  },
+  {
+   "id": "rf-sepsis",
+   "condition": "qSOFA ≥2 + عدوى مشتبهة",
+   "action": "حزمة الإنتان خلال ساعة",
+   "urgency": "emergency"
+  },
+  {
+   "id": "rf-meningitis",
+   "condition": "حمى + تيبس رقبة + تخليط",
+   "action": "مضادات حيوية فورية + ديكساميثازون",
+   "urgency": "emergency"
+  },
+  {
+   "id": "rf-dka",
+   "condition": "سكر مرتفع + كيتونات + حماض",
+   "action": "سوائل + إنسولين IV + مراقبة K",
+   "urgency": "emergency"
+  },
+  {
+   "id": "rf-haemorrhage",
+   "condition": "نزف نشط / هبوط ضغط + تسرّع",
+   "action": "أوقف النزف + نقل دم",
+   "urgency": "emergency"
+  },
+  {
+   "id": "rf-anaphylaxis",
+   "condition": "تحسس + ضيق تنفس/هبوط ضغط",
+   "action": "أدرينالين 0.3–0.5 mg IM فورًا",
+   "urgency": "emergency"
+  },
+  {
+   "id": "rf-hypertensive-emergency",
+   "condition": "BP ≥180/120 + إصابة أعضاء",
+   "action": "خفض تدريجي في وحدة العناية",
+   "urgency": "emergency"
+  },
+  {
+   "id": "rf-suicide",
+   "condition": "أفكار إيذاء نفس",
+   "action": "تقييم فوري + مسار الصحة النفسية",
+   "urgency": "emergency"
+  },
+  {
+   "id": "rf-preterm",
+   "condition": "مخاض مبكر/نزف مهبلي في الحمل",
+   "action": "تحويل فوري للولادة",
+   "urgency": "emergency"
+  }
+ ]
+}
