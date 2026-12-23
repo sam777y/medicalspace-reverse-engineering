@@ -1,0 +1,9 @@
+{
+ "source": "https://play.google.com/store/apps/details?id=com.manaco.medicalspace",
+ "package": "com.manaco.medicalspace",
+ "has_in_app_purchases": true,
+ "content_rating": "Everyone",
+ "downloads_band": "100+",
+ "developer": "MANA LLC (info@mana-co.com)",
+ "note": "Only these fields were extractable from the fetched listing."
+}

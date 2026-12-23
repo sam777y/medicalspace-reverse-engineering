@@ -1,0 +1,11 @@
+{
+ "Kotlin stdlib": {
+  "prefix": "Lkotlin",
+  "distinct_classes": 738,
+  "sample": [
+   "Lkotlinx/atomicfu/AtomicArray;",
+   "Lkotlinx/atomicfu/AtomicBoolean$Companion;",
+   "Lkotlinx/atomicfu/AtomicBoolean;"
+  ]
+ }
+}

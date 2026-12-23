@@ -1,0 +1,27 @@
+{
+ "logger": "extracted verbatim from assets/prescription_template.html",
+ "placeholders": [
+  "Logo",
+  "DoctorName",
+  "Specialty",
+  "ClinicName",
+  "Address",
+  "Phone",
+  "Patient",
+  "Date",
+  "Age",
+  "Gender",
+  "Drugs",
+  "Diagnosis",
+  "Advice"
+ ],
+ "drug_row_columns": [
+  "#",
+  "Drug",
+  "Dose",
+  "Frequency",
+  "Duration",
+  "Notes"
+ ],
+ "primary_color": "#1976D2"
+}

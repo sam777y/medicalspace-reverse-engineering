@@ -1,0 +1,212 @@
+{
+ "apk_file": "MedicalSpace_1.1.23.apk",
+ "zip_entries": 1969,
+ "uncompressed_total_bytes": 28984612,
+ "compressed_total_bytes": 23184378,
+ "has_native_lib_dir": false,
+ "has_dotnet_dll": false,
+ "has_assemblies_blob": false,
+ "has_res_values_dir": false,
+ "extension_histogram": {
+  ".xml": 792,
+  ".knm": 502,
+  ".png": 198,
+  ".bcmap": 168,
+  ".svg": 77,
+  ".version": 75,
+  "(no-ext)": 50,
+  ".properties": 20,
+  ".txt": 16,
+  ".pro": 16,
+  ".pfb": 10,
+  ".kotlin_builtins": 8,
+  ".ttf": 7,
+  ".mjs": 5,
+  ".wasm": 3,
+  ".dex": 3,
+  ".proto": 3,
+  ".css": 2,
+  ".html": 2,
+  ".json": 1,
+  ".coroutineexceptionhandler": 1,
+  ".maindispatcherfactory": 1,
+  ".mp3": 1,
+  ".pdf": 1,
+  ".icc": 1,
+  ".gif": 1,
+  ".js": 1,
+  ".jar": 1,
+  ".webp": 1,
+  ".binarypb": 1,
+  ".arsc": 1
+ },
+ "largest_entries": [
+  {
+   "path": "classes.dex",
+   "bytes": 9343820
+  },
+  {
+   "path": "classes3.dex",
+   "bytes": 3873688
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/build/pdf.worker.mjs",
+   "bytes": 1978100
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/web/compressed.tracemonkey-pldi-09.pdf",
+   "bytes": 1016315
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/build/pdf.mjs",
+   "bytes": 798756
+  },
+  {
+   "path": "res/drawable/codex_mage.png",
+   "bytes": 754638
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/build/pdf.sandbox.mjs",
+   "bytes": 728534
+  },
+  {
+   "path": "resources.arsc",
+   "bytes": 627696
+  },
+  {
+   "path": "res/drawable/logo.png",
+   "bytes": 617597
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/web/viewer.mjs",
+   "bytes": 613799
+  },
+  {
+   "path": "res/drawable/logo_pure.png",
+   "bytes": 473946
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/web/wasm/openjpeg_nowasm_fallback.js",
+   "bytes": 451777
+  },
+  {
+   "path": "res/drawable/edit_visit.png",
+   "bytes": 392097
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/web/viewer.css",
+   "bytes": 303394
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/web/wasm/openjpeg.wasm",
+   "bytes": 250009
+  },
+  {
+   "path": "res/drawable/latest_medical_insights.png",
+   "bytes": 247423
+  },
+  {
+   "path": "res/drawable/edit_visit_b.png",
+   "bytes": 244740
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/web/standard_fonts/LiberationSans-Italic.ttf",
+   "bytes": 162036
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/web/standard_fonts/LiberationSans-Regular.ttf",
+   "bytes": 139512
+  },
+  {
+   "path": "assets/pdfjs-5.4.624-dist/web/standard_fonts/LiberationSans-Bold.ttf",
+   "bytes": 137052
+  }
+ ],
+ "json_entries": [
+  "META-INF/kotlin-project-structure-metadata.json"
+ ],
+ "db_or_dataset_like": [],
+ "xml_layout_count": 150,
+ "drawable_names_sample": [
+  "$avd_hide_password__0.xml",
+  "$avd_hide_password__1.xml",
+  "$avd_hide_password__2.xml",
+  "$avd_show_password__0.xml",
+  "$avd_show_password__1.xml",
+  "$avd_show_password__2.xml",
+  "$m3_avd_hide_password__0.xml",
+  "$m3_avd_hide_password__1.xml",
+  "$m3_avd_hide_password__2.xml",
+  "$m3_avd_show_password__0.xml",
+  "$m3_avd_show_password__1.xml",
+  "$m3_avd_show_password__2.xml",
+  "$mtrl_checkbox_button_checked_unchecked__0.xml",
+  "$mtrl_checkbox_button_checked_unchecked__1.xml",
+  "$mtrl_checkbox_button_checked_unchecked__2.xml",
+  "$mtrl_checkbox_button_icon_checked_indeterminate__0.xml",
+  "$mtrl_checkbox_button_icon_checked_unchecked__0.xml",
+  "$mtrl_checkbox_button_icon_checked_unchecked__1.xml",
+  "$mtrl_checkbox_button_icon_checked_unchecked__2.xml",
+  "$mtrl_checkbox_button_icon_indeterminate_checked__0.xml",
+  "$mtrl_checkbox_button_icon_indeterminate_unchecked__0.xml",
+  "$mtrl_checkbox_button_icon_indeterminate_unchecked__1.xml",
+  "$mtrl_checkbox_button_icon_indeterminate_unchecked__2.xml",
+  "$mtrl_checkbox_button_icon_unchecked_checked__0.xml",
+  "$mtrl_checkbox_button_icon_unchecked_checked__1.xml",
+  "$mtrl_checkbox_button_icon_unchecked_checked__2.xml",
+  "$mtrl_checkbox_button_icon_unchecked_indeterminate__0.xml",
+  "$mtrl_checkbox_button_icon_unchecked_indeterminate__1.xml",
+  "$mtrl_checkbox_button_icon_unchecked_indeterminate__2.xml",
+  "$mtrl_checkbox_button_unchecked_checked__0.xml",
+  "$mtrl_checkbox_button_unchecked_checked__1.xml",
+  "$mtrl_checkbox_button_unchecked_checked__2.xml",
+  "$mtrl_switch_thumb_checked_pressed__0.xml",
+  "$mtrl_switch_thumb_checked_unchecked__0.xml",
+  "$mtrl_switch_thumb_checked_unchecked__1.xml",
+  "$mtrl_switch_thumb_pressed_checked__0.xml",
+  "$mtrl_switch_thumb_pressed_unchecked__0.xml",
+  "$mtrl_switch_thumb_unchecked_checked__0.xml",
+  "$mtrl_switch_thumb_unchecked_checked__1.xml",
+  "$mtrl_switch_thumb_unchecked_pressed__0.xml",
+  "$startup_orbit_vector__0.xml",
+  "$startup_orbit_vector__1.xml",
+  "$startup_orbit_vector__2.xml",
+  "abc_btn_borderless_material.xml",
+  "abc_btn_check_material.xml",
+  "abc_btn_check_material_anim.xml",
+  "abc_btn_default_mtrl_shape.xml",
+  "abc_btn_radio_material.xml",
+  "abc_btn_radio_material_anim.xml",
+  "abc_cab_background_internal_bg.xml",
+  "abc_cab_background_top_material.xml",
+  "abc_ic_ab_back_material.xml",
+  "abc_ic_arrow_drop_right_black_24dp.xml",
+  "abc_ic_clear_material.xml",
+  "abc_ic_go_search_api_material.xml",
+  "abc_ic_menu_copy_mtrl_am_alpha.xml",
+  "abc_ic_menu_cut_mtrl_alpha.xml",
+  "abc_ic_menu_overflow_material.xml",
+  "abc_ic_menu_paste_mtrl_am_alpha.xml",
+  "abc_ic_menu_selectall_mtrl_alpha.xml",
+  "abc_ic_menu_share_mtrl_alpha.xml",
+  "abc_ic_search_api_material.xml",
+  "abc_ic_voice_search_api_material.xml",
+  "abc_item_background_holo_dark.xml",
+  "abc_item_background_holo_light.xml",
+  "abc_list_selector_background_transition_holo_dark.xml",
+  "abc_list_selector_background_transition_holo_light.xml",
+  "abc_list_selector_holo_dark.xml",
+  "abc_list_selector_holo_light.xml",
+  "abc_ratingbar_indicator_material.xml",
+  "abc_ratingbar_material.xml",
+  "abc_ratingbar_small_material.xml",
+  "abc_seekbar_thumb_material.xml",
+  "abc_seekbar_tick_mark_material.xml",
+  "abc_seekbar_track_material.xml",
+  "abc_spinner_textfield_background_material.xml",
+  "abc_star_black_48dp.xml",
+  "abc_star_half_black_48dp.xml",
+  "abc_switch_thumb_material.xml",
+  "abc_tab_indicator_material.xml"
+ ]
+}

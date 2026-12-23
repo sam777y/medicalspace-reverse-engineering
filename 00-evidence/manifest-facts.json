@@ -1,0 +1,42 @@
+{
+ "package": "com.manaco.medicalspace",
+ "app_label": "MedicalSpace",
+ "versionName": "1.1.23",
+ "permissions": [
+  "android.permission.ACCESS_ADSERVICES_AD_ID",
+  "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+  "android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE",
+  "android.permission.ACCESS_ADSERVICES_TOPICS",
+  "android.permission.ACCESS_NETWORK_STATE",
+  "android.permission.BIND_JOB_SERVICE",
+  "android.permission.BLUETOOTH",
+  "android.permission.BLUETOOTH_ADMIN",
+  "android.permission.BLUETOOTH_CONNECT",
+  "android.permission.CAMERA",
+  "android.permission.DUMP",
+  "android.permission.INTERNET",
+  "android.permission.MODIFY_AUDIO_SETTINGS",
+  "android.permission.POST_NOTIFICATIONS",
+  "android.permission.READ_EXTERNAL_STORAGE",
+  "android.permission.RECORD_AUDIO",
+  "android.permission.VIBRATE",
+  "android.permission.WAKE_LOCK",
+  "android.permission.WRITE_EXTERNAL_STORAGE"
+ ],
+ "permission_count": 19,
+ "manifest_snippets_around_version": [
+  "uiredSplitTypes\u0000\nsplitTypes\u0000\u001benableOnBackInvokedCallback\u0000\u0000\u0000\u00061.1.23\u0000\u000216\u0000\u00059.1.0\u0000%Essentials Battery Broadcast Receiver\u0000*Es"
+ ],
+ "manaco_components": [
+  "com.manaco.medicalspace.CameraCaptureFileProvider",
+  "com.manaco.medicalspace.DYNAMIC",
+  "com.manaco.medicalspace.FacebookInitProvider",
+  "com.manaco.medicalspace.MainActivity",
+  "com.manaco.medicalspace.androidx",
+  "com.manaco.medicalspace.camera.capture",
+  "com.manaco.medicalspace.fileProvider",
+  "com.manaco.medicalspace.firebaseinitprovider",
+  "com.manaco.medicalspace.mono.MonoRuntimeProvider."
+ ],
+ "decoding_note": "AndroidManifest.xml is binary AXML; strings read from decoded UTF-16 pool. Numeric versionCode/minSdk/targetSdk not parsed -> unconfirmed."
+}

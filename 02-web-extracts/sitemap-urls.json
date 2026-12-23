@@ -1,0 +1,30 @@
+{
+ "source": "https://medicalspace.app/sitemap.xml",
+ "fetched": "2026-12-23",
+ "urls": [
+  "https://medicalspace.app/",
+  "https://medicalspace.app/medicalspace-ar.html",
+  "https://medicalspace.app/medicalspace-fr.html",
+  "https://medicalspace.app/medicalspace-tr.html",
+  "https://medicalspace.app/privacy.html",
+  "https://medicalspace.app/terms.html",
+  "https://medicalspace.app/medicalspace-delete-account.html",
+  "https://medicalspace.app/patient-records.html",
+  "https://medicalspace.app/patient-records-ar.html",
+  "https://medicalspace.app/patient-records-fr.html",
+  "https://medicalspace.app/patient-records-tr.html",
+  "https://medicalspace.app/medical-ai-assistant.html",
+  "https://medicalspace.app/medical-ai-assistant-ar.html",
+  "https://medicalspace.app/medical-ai-assistant-fr.html",
+  "https://medicalspace.app/medical-ai-assistant-tr.html",
+  "https://medicalspace.app/team-permissions.html",
+  "https://medicalspace.app/team-permissions-ar.html",
+  "https://medicalspace.app/team-permissions-fr.html",
+  "https://medicalspace.app/team-permissions-tr.html",
+  "https://medicalspace.app/doctor-chat-translation.html",
+  "https://medicalspace.app/doctor-chat-translation-ar.html",
+  "https://medicalspace.app/doctor-chat-translation-fr.html",
+  "https://medicalspace.app/doctor-chat-translation-tr.html"
+ ],
+ "count": 23
+}

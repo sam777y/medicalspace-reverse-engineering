@@ -1,0 +1,43 @@
+{
+ "source": "https://medicalspace.app/privacy.html",
+ "effective": "2026-09-02",
+ "last_updated": "2026-12-04",
+ "named_providers": [
+  "Google Play Billing",
+  "Stripe"
+ ],
+ "provider_categories": [
+  "cloud hosting",
+  "databases",
+  "authentication",
+  "storage",
+  "payment processing",
+  "artificial intelligence",
+  "speech recognition",
+  "text-to-speech",
+  "communication",
+  "video and audio calls",
+  "email",
+  "analytics",
+  "security",
+  "monitoring",
+  "crash reporting",
+  "customer support",
+  "infrastructure management"
+ ],
+ "ai_training_clause": "MANA does not authorize third-party providers to use customer medical records or personal health information to train general-purpose AI models.",
+ "ai_provider_change_clause": "MANA may change or replace an underlying AI technology provider from time to time.",
+ "data_categories": [
+  "account",
+  "professional",
+  "patient (incl. DICOM, images, voice recordings, transcriptions, labs)",
+  "professional verification",
+  "rewards & AI usage credits",
+  "communications & messages",
+  "voice/camera/AI-submitted/translation data",
+  "subscription & payment",
+  "technical & usage"
+ ],
+ "retention": "as long as reasonably necessary; account deletion does not delete provider-held medical records",
+ "international_transfer": "may transfer across borders; doctor responsible for local law compliance"
+}
