@@ -90,7 +90,7 @@
 | `04-ai-assistant/fixtures/observed-hypertension-example.json` | **مخرَج حقيقي مُستخرَج بالعين** من لقطات `ai-summary/ai-differential/ai-investigations.webp` (5 كتل) | المصدر مذكور داخل الملف |
 | `04-ai-assistant/tools/agent-tools.mjs` | 6 «أدوات»: بناء سياق، اشتقاق حسابات، فحص أعلام حمراء، فحص تفاعلات/حساسية، تركيب رسائل LLM، تدقيق مخطّط، تحليل بلا نموذج | `node 04-ai-assistant/tools/agent-tools.test.mjs` → **14/14** |
 | `05-calculators/calculators.mjs` | **27 حاسبة** ESM بلا تبعيات: BMI, BSA, eGFR CKD-EPI 2021, Cockcroft-Gault, Na مصحّح, Anion gap, Ca مصحّح, QTc×4, MAP, Shock index, CHA₂DS₂-VASc, HAS-BLED, Wells DVT/PE, CURB-65, qSOFA, GCS, Child-Pugh, MELD-Na, IBW/adjBW, LDL Friedewald, eAG, Osm, A–a gradient, Parkland, Holliday-Segar, جرعة بالوزن | `node 05-calculators/calculators.test.mjs` → **41/41** |
-| `07-knowledge-base/*.json` | 5 مجموعات: 20 دواءً، 41 قيمة مرجعية، 30 ترميز ICD-10، 14 تفاعلًا دوائيًا، 10 أعلام حمراء — كلها مع إفصاح «بيانات أولية» | أحجام السجلات في `count` داخل كل ملف |
+| `07-knowledge-base/*.json` | 5 مجموعات: 20 دواءً، 40 قيمة مرجعية، 30 ترميز ICD-10، 14 تفاعلًا دوائيًا، 10 أعلام حمراء — كلها مع إفصاح «بيانات أولية» | أحجام السجلات في `count` داخل كل ملف |
 
 > **تنبيه صدق:** لم تُستخرج أي من هذه الملفات الجديدة من APK MedicalSpace (فالحزمة لا تحتويها — راجع §4).
 > هذه **بناء عملي** لصالح «منصة الصحة اليمنية»، ومُشتقّ من (أ) بنية المخرجات المرصودة في لقطاتهم الرسمية،
